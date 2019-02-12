@@ -2,10 +2,14 @@
 ### Create simple, customizable popups for users.
 
 Firstly, include jInfo in your project. I recommend using JsDelivr:
-`<script type="text/javascript" src="https://cdn.jsdelivr.net/gh/aabbccsmith/jInfo/src/jinfo.min.js"></script>`
+```html
+<script type="text/javascript" src="https://cdn.jsdelivr.net/gh/aabbccsmith/jInfo/src/jinfo.min.js"></script>
+```
 
 Next, create a jInfo:
-`var myInformation = new jInfo(position, style, primaryFont, content, parent, callback);`
+```js
+var myInformation = new jInfo(position, style, primaryFont, content, parent, callback);
+```
 
 Done! For settings and options, please continue reading:
 
