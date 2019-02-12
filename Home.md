@@ -32,4 +32,4 @@ Now add settings:
 
 **Callback:** the function to call once the jInfo has been created. Replies with one argument with the value `true`.
 
-[Next Steps...](https://github.com/aabbccsmith/jInfo/wiki/methods)
+[Next Steps...](https://github.com/aabbccsmith/jInfo/wiki/Methods)
