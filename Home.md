@@ -10,8 +10,7 @@ Next, create a jInfo:
 ```js
 var myInformation = new jInfo(position, style, primaryFont, content, parent, callback);
 ```
-
-Done! For settings and options, please continue reading:
+Now add settings: 
 
 **Positions:**
 `bottomLeft`
@@ -32,3 +31,5 @@ Done! For settings and options, please continue reading:
 **Parent:** (optional) the parent that the element will be appended to.
 
 **Callback:** the function to call once the jInfo has been created. Replies with one argument with the value `true`.
+
+[Next Steps...](https://github.com/aabbccsmith/jInfo/wiki/methods)
